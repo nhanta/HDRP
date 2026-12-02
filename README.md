@@ -1,4 +1,7 @@
 # An Integrated Method for Disease Risk Prediction Using Next-Generation Sequencing Data
+Code for the paper published in *VNU Journal of Science: Computer Science and Communication Engineering* 40(2), 2024.
+Van Nhan Ta, Trung Du Dang, Thi Hong Minh Nguyen. [doi:10.25073/2588-1086/vnucsce.2687](https://doi.org/10.25073/2588-1086/vnucsce.2687)
+
 This study presents a preprocessing methodology tailored for next-generation sequencing (NGS) data, integrating advanced computational tools. Leveraging the inherent advantages of NGS technology, this methodology ensures the acquisition of high-quality data essential for model training. Consequently, machine learning algorithms and neural networks are deployed to accurately predict disease risk and identify significant genetic variants.
 ## Tool Installations
 ### Installing GATK 4.2.0.0
@@ -91,6 +94,19 @@ Execute the following command for obesity risk prediction:
 python prediction.py \
 ../data/obesity \
 ../results/obesity
+```
+## Citation
+
+```bibtex
+@article{ta2024integrated,
+  title   = {An Integrated Method for Disease Risk Prediction Using Next-Generation Sequencing Data},
+  author  = {Ta, Van Nhan and Dang, Trung Du and Nguyen, Thi Hong Minh},
+  journal = {VNU Journal of Science: Computer Science and Communication Engineering},
+  volume  = {40},
+  number  = {2},
+  year    = {2024},
+  doi     = {10.25073/2588-1086/vnucsce.2687}
+}
 ```
 ### Evaluate Performance
 Evaluate the performance using:
