@@ -95,6 +95,13 @@ python prediction.py \
 ../data/obesity \
 ../results/obesity
 ```
+### Evaluate Performance
+Evaluate the performance using:
+```
+python evaluation.py \
+../results/obesity \
+../results/obesity
+```
 ## Citation
 
 ```bibtex
@@ -107,11 +114,4 @@ python prediction.py \
   year    = {2024},
   doi     = {10.25073/2588-1086/vnucsce.2687}
 }
-```
-### Evaluate Performance
-Evaluate the performance using:
-```
-python evaluation.py \
-../results/obesity \
-../results/obesity
 ```
